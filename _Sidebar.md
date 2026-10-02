@@ -2,6 +2,9 @@
 
 [Home](Home)
 
+### Inleiding
+[Inleiding](Inleiding)
+
 ### Onderzoek
 - [Onderzoek Clojure](Onderzoek)
 
