@@ -8,6 +8,7 @@ berekent hoe groot de kans is om bust te gaan wanneer er een nieuwe kaart wordt 
 
 ## Inhoud
 
+- [Inleiding](Inleiding)
 - [Onderzoek](Onderzoek)
 - [Challenge](Challenge)
 - [Reflectie](Reflectie)
