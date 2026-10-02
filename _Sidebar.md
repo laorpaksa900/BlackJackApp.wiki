@@ -3,7 +3,7 @@
 [Home](Home)
 
 ### Inleiding
-[Inleiding](Inleiding)
+- [Inleiding](Inleiding)
 
 ### Onderzoek
 - [Onderzoek Clojure](Onderzoek)
