@@ -12,3 +12,4 @@ berekent hoe groot de kans is om bust te gaan wanneer er een nieuwe kaart wordt 
 - [Challenge](Challenge)
 - [Reflectie](Reflectie)
 - [Conclusie](Conclusie)
+- [Bronnen](Bronnen)
