@@ -11,6 +11,10 @@
 ### Challenge
 - [Blackjack Challenge](Challenge)
 
+### Implementatie
+
+- [Implementatie](Implementatie)
+
 ### Afronding
 - [Reflectie](Reflectie)
 - [Conclusie](Conclusie)
